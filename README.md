@@ -3,10 +3,10 @@
 Homebrew formulae by Abhishek Sharma.
 
 ```sh
-brew install abhisheksharm-3/tap/claude-touchbar
-claude-touchbar-setup
+brew install abhisheksharm-3/tap/claude-critter
+claude-critter-setup
 ```
 
 | Formula | What it is |
 | --- | --- |
-| [claude-touchbar](https://github.com/abhisheksharm-3/claude-touchbar) | An animated pixel critter in your MacBook Touch Bar that shows what Claude Code is doing |
+| [claude-critter](https://github.com/abhisheksharm-3/claude-critter) | An animated pixel critter in your Mac's menu bar and Touch Bar that shows what Claude Code is doing |
