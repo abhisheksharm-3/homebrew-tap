@@ -1,5 +1,5 @@
 class ClaudeCritter < Formula
-  desc "Animated pixel critter in the menu bar and Touch Bar that shows what Claude Code is doing"
+  desc "Pixel critter in the menu bar and Touch Bar showing what Claude Code is doing"
   homepage "https://github.com/abhisheksharm-3/claude-critter"
   url "https://github.com/abhisheksharm-3/claude-critter/archive/refs/tags/v1.1.0.tar.gz"
   sha256 "5c42be0aedfcff4232bbc4feb45a3793a3ecd09efc8f6b69aa6b08b4be6a6830"
