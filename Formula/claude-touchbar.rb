@@ -1,8 +1,8 @@
 class ClaudeTouchbar < Formula
   desc "Animated pixel critter in the Touch Bar that shows what Claude Code is doing"
   homepage "https://github.com/abhisheksharm-3/claude-touchbar"
-  url "https://github.com/abhisheksharm-3/claude-touchbar/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "bc52d20b1905e1038eae212cfa119efdfb6c070c2add0b93ae88ccf516bbf028"
+  url "https://github.com/abhisheksharm-3/claude-touchbar/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "adb97e7c77a8ac8216b92e942f5c3502b95ee6b12c09483b194b9c82c4808e03"
   license "MIT"
 
   depends_on "jq"
