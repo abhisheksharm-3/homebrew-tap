@@ -1,8 +1,8 @@
 class ClaudeCritter < Formula
   desc "Pixel critter in the menu bar and Touch Bar showing what Claude Code is doing"
   homepage "https://github.com/abhisheksharm-3/claude-critter"
-  url "https://github.com/abhisheksharm-3/claude-critter/archive/refs/tags/v1.8.2.tar.gz"
-  sha256 "41f78c0fc956943fb4dc2881e87260ef6ba4accca6dcf0b96105f6fa56affcd2"
+  url "https://github.com/abhisheksharm-3/claude-critter/archive/refs/tags/v1.9.0.tar.gz"
+  sha256 "a60d7bb39c3a8f9d35327421f8cb016b97b8117281aa940f7ff7427a70d96761"
   license "MIT"
 
   depends_on "jq"
@@ -10,8 +10,8 @@ class ClaudeCritter < Formula
 
   def install
     system ENV.cc, "-fobjc-arc", "-O2", "-Wno-deprecated-declarations",
-           "-framework", "AppKit", "-framework", "QuartzCore", "-framework", "IOKit",
-           "-o", "claude-critter", "src/main.m"
+           "-framework", "AppKit", "-framework", "QuartzCore", "-framework", "IOKit", "-framework", "EventKit",
+           "-sectcreate", "__TEXT", "__info_plist", "src/Info.plist", "-o", "claude-critter", "src/main.m"
     bin.install "claude-critter"
     bin.install Dir["bin/*"]
   end
