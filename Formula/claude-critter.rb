@@ -1,8 +1,8 @@
 class ClaudeCritter < Formula
   desc "Pixel critter in the menu bar and Touch Bar showing what Claude Code is doing"
   homepage "https://github.com/abhisheksharm-3/claude-critter"
-  url "https://github.com/abhisheksharm-3/claude-critter/archive/refs/tags/v1.9.1.tar.gz"
-  sha256 "93f018807ccfa8731ba07ef7b3d7543d3d2322e3e70419fee88579098a54e523"
+  url "https://github.com/abhisheksharm-3/claude-critter/archive/refs/tags/v1.9.2.tar.gz"
+  sha256 "84872bf01fb265c804363d5d78dbf3a21a3fcc2ccbb387473218ceb1a57f1b44"
   license "MIT"
 
   depends_on "jq"
