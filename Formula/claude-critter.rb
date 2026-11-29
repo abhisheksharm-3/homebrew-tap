@@ -10,7 +10,8 @@ class ClaudeCritter < Formula
 
   def install
     system ENV.cc, "-fobjc-arc", "-O2", "-Wno-deprecated-declarations",
-           "-framework", "AppKit", "-framework", "QuartzCore", "-framework", "IOKit", "-o", "claude-critter", "src/main.m"
+           "-framework", "AppKit", "-framework", "QuartzCore", "-framework", "IOKit",
+           "-o", "claude-critter", "src/main.m"
     bin.install "claude-critter"
     bin.install Dir["bin/*"]
   end
